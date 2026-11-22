@@ -1,4 +1,10 @@
-function slugify(title) {}
+function slugify(title) {
+  const lowerTitle = title.toLowerCase();
+  const words = lowerTitle.split(' ');
+  const slug = words.join('-');
+
+  return slug;
+}
 
 console.log(slugify('Arrays for beginners')); // "arrays-for-beginners"
 console.log(slugify('English for developer')); // "english-for-developer"
